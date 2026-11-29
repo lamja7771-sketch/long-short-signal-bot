@@ -19301,5 +19301,33 @@
     "last_candle_close": 0.0379,
     "alert_type": "NEW BOS",
     "sent_at": 1795920159
+  },
+  {
+    "symbol": "CLAUDIA_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "entry": 0.007378,
+    "stop_loss": 0.00776,
+    "tp1": 0.0070091,
+    "tp2": 0.0066402,
+    "tp3": 0.005806429215551612,
+    "sma50": 0.008522499999999999,
+    "ema20": 0.0073416847743367685,
+    "ema200": 0.005806429215551612,
+    "gap_percent": 46.77695505481779,
+    "price_gap_ratio": 0.42138077054292905,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 0.007168,
+    "bos_timestamp": 1795824000,
+    "bos_candle_timestamp": 1795824000,
+    "bos_open": 0.00776,
+    "bos_high": 0.00776,
+    "bos_low": 0.007,
+    "bos_close": 0.007056,
+    "swing_timestamp": 1795608000,
+    "last_candle_timestamp": 1795953600,
+    "last_candle_close": 0.006935,
+    "alert_type": "NEW BOS",
+    "sent_at": 1795979542
   }
 ]

@@ -3855,5 +3855,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1795898700,
     "last_sent": 1795920159
+  },
+  "CLAUDIA_USDT_4h_SHORT_1795824000": {
+    "symbol": "CLAUDIA_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "bos_timestamp": 1795824000,
+    "last_sent": 1795979542
   }
 }
