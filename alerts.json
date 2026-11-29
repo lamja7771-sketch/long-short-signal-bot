@@ -3841,5 +3841,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1795882500,
     "last_sent": 1795902277
+  },
+  "EVAA_USDT_1h_LONG_1795885200": {
+    "symbol": "EVAA_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1795885200,
+    "last_sent": 1795920159
+  },
+  "LAB_USDT_15m_SHORT_1795898700": {
+    "symbol": "LAB_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1795898700,
+    "last_sent": 1795920159
   }
 }
