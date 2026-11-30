@@ -3862,5 +3862,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1795824000,
     "last_sent": 1795979542
+  },
+  "BULLA_USDT_1h_SHORT_1795888800": {
+    "symbol": "BULLA_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1795888800,
+    "last_sent": 1796001910
   }
 }

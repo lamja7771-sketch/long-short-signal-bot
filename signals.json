@@ -19329,5 +19329,33 @@
     "last_candle_close": 0.006935,
     "alert_type": "NEW BOS",
     "sent_at": 1795979542
+  },
+  {
+    "symbol": "BULLA_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "entry": 0.049642,
+    "stop_loss": 0.052137,
+    "tp1": 0.0471599,
+    "tp2": 0.0446778,
+    "tp3": 0.04178214906901267,
+    "sma50": 0.05230156,
+    "ema20": 0.05027845761123607,
+    "ema200": 0.04178214906901267,
+    "gap_percent": 25.17680675929843,
+    "price_gap_ratio": 0.25282404285259513,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 0.051696,
+    "bos_timestamp": 1795888800,
+    "bos_candle_timestamp": 1795888800,
+    "bos_open": 0.051811,
+    "bos_high": 0.052137,
+    "bos_low": 0.050354,
+    "bos_close": 0.050406,
+    "swing_timestamp": 1795831200,
+    "last_candle_timestamp": 1795996800,
+    "last_candle_close": 0.048346,
+    "alert_type": "NEW BOS",
+    "sent_at": 1796001910
   }
 ]
