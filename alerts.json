@@ -3932,5 +3932,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1796350500,
     "last_sent": 1796372296
+  },
+  "MVLL_USDT_4h_LONG_1796256000": {
+    "symbol": "MVLL_USDT",
+    "timeframe": "4h",
+    "direction": "LONG",
+    "bos_timestamp": 1796256000,
+    "last_sent": 1796404245
+  },
+  "PARTI_USDT_15m_LONG_1796381100": {
+    "symbol": "PARTI_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796381100,
+    "last_sent": 1796404245
   }
 }
