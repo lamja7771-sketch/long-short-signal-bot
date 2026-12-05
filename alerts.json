@@ -3917,7 +3917,7 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1796083200,
-    "last_sent": 1796372296
+    "last_sent": 1796510663
   },
   "FIGHT_USDT_1h_SHORT_1796295600": {
     "symbol": "FIGHT_USDT",
@@ -3960,5 +3960,82 @@
     "direction": "LONG",
     "bos_timestamp": 1796442300,
     "last_sent": 1796453668
+  },
+  "SKYAI_USDT_15m_LONG_1796490900": {
+    "symbol": "SKYAI_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490900,
+    "last_sent": 1796510663
+  },
+  "0G_USDT_15m_LONG_1796490900": {
+    "symbol": "0G_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490900,
+    "last_sent": 1796510663
+  },
+  "BVOL_USDT_15m_SHORT_1796491800": {
+    "symbol": "BVOL_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1796491800,
+    "last_sent": 1796510663
+  },
+  "TWT_USDT_15m_LONG_1796506200": {
+    "symbol": "TWT_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796506200,
+    "last_sent": 1796510663
+  },
+  "LAYER_USDT_15m_LONG_1796489100": {
+    "symbol": "LAYER_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796489100,
+    "last_sent": 1796510663
+  },
+  "PONS_USDT_15m_LONG_1796491800": {
+    "symbol": "PONS_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796491800,
+    "last_sent": 1796510663
+  },
+  "NAORIS_USDT_15m_LONG_1796488200": {
+    "symbol": "NAORIS_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796488200,
+    "last_sent": 1796510663
+  },
+  "ROSE_USDT_15m_LONG_1796490000": {
+    "symbol": "ROSE_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490000,
+    "last_sent": 1796510663
+  },
+  "JUP_USDT_15m_LONG_1796506200": {
+    "symbol": "JUP_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796506200,
+    "last_sent": 1796510663
+  },
+  "ZEREBRO_USDT_15m_SHORT_1796492700": {
+    "symbol": "ZEREBRO_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1796492700,
+    "last_sent": 1796510663
+  },
+  "AXS_USDT_15m_LONG_1796490900": {
+    "symbol": "AXS_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490900,
+    "last_sent": 1796510663
   }
 }
