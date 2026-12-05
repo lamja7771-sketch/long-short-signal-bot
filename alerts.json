@@ -3946,5 +3946,19 @@
     "direction": "LONG",
     "bos_timestamp": 1796381100,
     "last_sent": 1796404245
+  },
+  "AGT_USDT_4h_LONG_1796256000": {
+    "symbol": "AGT_USDT",
+    "timeframe": "4h",
+    "direction": "LONG",
+    "bos_timestamp": 1796256000,
+    "last_sent": 1796453668
+  },
+  "STONK_USDT_15m_LONG_1796442300": {
+    "symbol": "STONK_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796442300,
+    "last_sent": 1796453668
   }
 }
