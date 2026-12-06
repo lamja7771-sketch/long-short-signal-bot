@@ -4205,5 +4205,19 @@
     "direction": "LONG",
     "bos_timestamp": 1796509800,
     "last_sent": 1796528100
+  },
+  "CKB_USDT_15m_SHORT_1796546700": {
+    "symbol": "CKB_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1796546700,
+    "last_sent": 1796560514
+  },
+  "LAB_USDT_15m_LONG_1796537700": {
+    "symbol": "LAB_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796537700,
+    "last_sent": 1796560514
   }
 }
