@@ -4037,5 +4037,173 @@
     "direction": "LONG",
     "bos_timestamp": 1796490900,
     "last_sent": 1796510663
+  },
+  "EDU_USDT_15m_LONG_1796521500": {
+    "symbol": "EDU_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796521500,
+    "last_sent": 1796528100
+  },
+  "DRIFT_USDT_15m_LONG_1796518800": {
+    "symbol": "DRIFT_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796518800,
+    "last_sent": 1796528100
+  },
+  "O_USDT_15m_SHORT_1796517900": {
+    "symbol": "O_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1796517900,
+    "last_sent": 1796528100
+  },
+  "FARTCOIN_USDT_15m_LONG_1796514300": {
+    "symbol": "FARTCOIN_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796514300,
+    "last_sent": 1796528100
+  },
+  "TOWNS_USDT_15m_LONG_1796519700": {
+    "symbol": "TOWNS_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796519700,
+    "last_sent": 1796528100
+  },
+  "M_USDT_15m_LONG_1796514300": {
+    "symbol": "M_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796514300,
+    "last_sent": 1796528100
+  },
+  "DATA_USDT_15m_LONG_1796508000": {
+    "symbol": "DATA_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796508000,
+    "last_sent": 1796528100
+  },
+  "SIREN_USDT_15m_LONG_1796521500": {
+    "symbol": "SIREN_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796521500,
+    "last_sent": 1796528100
+  },
+  "SLX_USDT_15m_LONG_1796490900": {
+    "symbol": "SLX_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490900,
+    "last_sent": 1796528100
+  },
+  "OPN_USDT_15m_LONG_1796526000": {
+    "symbol": "OPN_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526000,
+    "last_sent": 1796528100
+  },
+  "B_USDT_15m_LONG_1796526900": {
+    "symbol": "B_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526900,
+    "last_sent": 1796528100
+  },
+  "ATH_USDT_15m_LONG_1796526900": {
+    "symbol": "ATH_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526900,
+    "last_sent": 1796528100
+  },
+  "AIGENSYN_USDT_15m_LONG_1796514300": {
+    "symbol": "AIGENSYN_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796514300,
+    "last_sent": 1796528100
+  },
+  "ROBO_USDT_15m_LONG_1796518800": {
+    "symbol": "ROBO_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796518800,
+    "last_sent": 1796528100
+  },
+  "IO_USDT_15m_LONG_1796526900": {
+    "symbol": "IO_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526900,
+    "last_sent": 1796528100
+  },
+  "COAI_USDT_15m_LONG_1796506200": {
+    "symbol": "COAI_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796506200,
+    "last_sent": 1796528100
+  },
+  "GIGGLE_USDT_15m_LONG_1796526900": {
+    "symbol": "GIGGLE_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526900,
+    "last_sent": 1796528100
+  },
+  "DOS_USDT_15m_LONG_1796515200": {
+    "symbol": "DOS_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796515200,
+    "last_sent": 1796528100
+  },
+  "GUN_USDT_15m_LONG_1796520600": {
+    "symbol": "GUN_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796520600,
+    "last_sent": 1796528100
+  },
+  "VIRTUAL_USDT_15m_LONG_1796526000": {
+    "symbol": "VIRTUAL_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526000,
+    "last_sent": 1796528100
+  },
+  "PNUT_USDT_15m_LONG_1796526900": {
+    "symbol": "PNUT_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796526900,
+    "last_sent": 1796528100
+  },
+  "DYDX_USDT_15m_LONG_1796490900": {
+    "symbol": "DYDX_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796490900,
+    "last_sent": 1796528100
+  },
+  "WET_USDT_15m_LONG_1796524200": {
+    "symbol": "WET_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796524200,
+    "last_sent": 1796528100
+  },
+  "ALICE_USDT_15m_LONG_1796509800": {
+    "symbol": "ALICE_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796509800,
+    "last_sent": 1796528100
   }
 }
