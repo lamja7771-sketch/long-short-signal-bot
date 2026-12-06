@@ -4219,5 +4219,19 @@
     "direction": "LONG",
     "bos_timestamp": 1796537700,
     "last_sent": 1796560514
+  },
+  "BTW_USDT_1h_SHORT_1796493600": {
+    "symbol": "BTW_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1796493600,
+    "last_sent": 1796590596
+  },
+  "JCT_USDT_15m_LONG_1796573700": {
+    "symbol": "JCT_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1796573700,
+    "last_sent": 1796590596
   }
 }
