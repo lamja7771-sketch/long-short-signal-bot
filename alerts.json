@@ -4247,5 +4247,103 @@
     "direction": "LONG",
     "bos_timestamp": 1796547600,
     "last_sent": 1796609993
+  },
+  "PIPPIN_USDT_1h_LONG_1796554800": {
+    "symbol": "PIPPIN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796554800,
+    "last_sent": 1796644176
+  },
+  "ON_USDT_1h_LONG_1796605200": {
+    "symbol": "ON_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796605200,
+    "last_sent": 1796644176
+  },
+  "STAR_USDT_1h_LONG_1796616000": {
+    "symbol": "STAR_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796616000,
+    "last_sent": 1796644176
+  },
+  "CONL_USDT_1h_LONG_1796623200": {
+    "symbol": "CONL_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796623200,
+    "last_sent": 1796644176
+  },
+  "TOWNS_USDT_1h_LONG_1796558400": {
+    "symbol": "TOWNS_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796558400,
+    "last_sent": 1796644176
+  },
+  "ROBO_USDT_1h_LONG_1796626800": {
+    "symbol": "ROBO_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796626800,
+    "last_sent": 1796644176
+  },
+  "FARTCOIN_USDT_1h_LONG_1796616000": {
+    "symbol": "FARTCOIN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796616000,
+    "last_sent": 1796644176
+  },
+  "BICO_USDT_1h_LONG_1796630400": {
+    "symbol": "BICO_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796630400,
+    "last_sent": 1796644176
+  },
+  "HEI_USDT_1h_LONG_1796554800": {
+    "symbol": "HEI_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796554800,
+    "last_sent": 1796644176
+  },
+  "THE_USDT_1h_LONG_1796623200": {
+    "symbol": "THE_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796623200,
+    "last_sent": 1796644176
+  },
+  "ERA_USDT_1h_LONG_1796583600": {
+    "symbol": "ERA_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796583600,
+    "last_sent": 1796644176
+  },
+  "HAEDAL_USDT_1h_LONG_1796619600": {
+    "symbol": "HAEDAL_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796619600,
+    "last_sent": 1796644176
+  },
+  "BANK_USDT_1h_LONG_1796630400": {
+    "symbol": "BANK_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796630400,
+    "last_sent": 1796644176
+  },
+  "AIGENSYN_USDT_1h_LONG_1796619600": {
+    "symbol": "AIGENSYN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796619600,
+    "last_sent": 1796644176
   }
 }
