@@ -3917,7 +3917,7 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1796083200,
-    "last_sent": 1796510663
+    "last_sent": 1796609993
   },
   "FIGHT_USDT_1h_SHORT_1796295600": {
     "symbol": "FIGHT_USDT",
@@ -4233,5 +4233,19 @@
     "direction": "LONG",
     "bos_timestamp": 1796573700,
     "last_sent": 1796590596
+  },
+  "SNXX_USDT_4h_LONG_1796299200": {
+    "symbol": "SNXX_USDT",
+    "timeframe": "4h",
+    "direction": "LONG",
+    "bos_timestamp": 1796299200,
+    "last_sent": 1796609993
+  },
+  "AIGENSYN_USDT_1h_LONG_1796547600": {
+    "symbol": "AIGENSYN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796547600,
+    "last_sent": 1796609993
   }
 }
