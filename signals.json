@@ -21401,5 +21401,33 @@
     "last_candle_close": 0.01022,
     "alert_type": "HOURLY BOS REPEAT",
     "sent_at": 1796691215
+  },
+  {
+    "symbol": "CKB_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "entry": 0.001505,
+    "stop_loss": 0.001539,
+    "tp1": 0.00142975,
+    "tp2": 0.0013545,
+    "tp3": 0.0012577453234803538,
+    "sma50": 0.0015743999999999999,
+    "ema20": 0.0015113996812989674,
+    "ema200": 0.0012577453234803538,
+    "gap_percent": 25.176374788134304,
+    "price_gap_ratio": 0.21916619316277203,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 0.001523,
+    "bos_timestamp": 1796716800,
+    "bos_candle_timestamp": 1796716800,
+    "bos_open": 0.001539,
+    "bos_high": 0.001539,
+    "bos_low": 0.001474,
+    "bos_close": 0.001518,
+    "swing_timestamp": 1796688000,
+    "last_candle_timestamp": 1796763600,
+    "last_candle_close": 0.001533,
+    "alert_type": "NEW BOS",
+    "sent_at": 1796769559
   }
 ]
