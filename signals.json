@@ -21373,5 +21373,33 @@
     "last_candle_close": 0.01118,
     "alert_type": "NEW BOS",
     "sent_at": 1796644176
+  },
+  {
+    "symbol": "PIPPIN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "entry": 0.01024,
+    "stop_loss": 0.0091,
+    "tp1": 0.010752000000000001,
+    "tp2": 0.011264000000000001,
+    "tp3": 0.011917317596557848,
+    "sma50": 0.009724,
+    "ema20": 0.010139220838788841,
+    "ema200": 0.011917317596557848,
+    "gap_percent": 22.555713662668126,
+    "price_gap_ratio": 0.23526004661149008,
+    "bos_type": "BULLISH BOS",
+    "bos_price": 0.00914,
+    "bos_timestamp": 1796554800,
+    "bos_candle_timestamp": 1796554800,
+    "bos_open": 0.00913,
+    "bos_high": 0.00928,
+    "bos_low": 0.0091,
+    "bos_close": 0.00922,
+    "swing_timestamp": 1796490000,
+    "last_candle_timestamp": 1796684400,
+    "last_candle_close": 0.01022,
+    "alert_type": "HOURLY BOS REPEAT",
+    "sent_at": 1796691215
   }
 ]
