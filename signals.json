@@ -21485,5 +21485,33 @@
     "last_candle_close": 0.1053,
     "alert_type": "NEW BOS",
     "sent_at": 1796800240
+  },
+  {
+    "symbol": "EDEN_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "entry": 0.10705,
+    "stop_loss": 0.10738,
+    "tp1": 0.1016975,
+    "tp2": 0.09634500000000001,
+    "tp3": 0.0872726545324811,
+    "sma50": 0.1145964,
+    "ema20": 0.10904466831267362,
+    "ema200": 0.0872726545324811,
+    "gap_percent": 31.308484443256567,
+    "price_gap_ratio": 0.27618468372027466,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 0.1059,
+    "bos_timestamp": 1796853600,
+    "bos_candle_timestamp": 1796853600,
+    "bos_open": 0.10694,
+    "bos_high": 0.10738,
+    "bos_low": 0.10139,
+    "bos_close": 0.105,
+    "swing_timestamp": 1796822100,
+    "last_candle_timestamp": 1796853600,
+    "last_candle_close": 0.105,
+    "alert_type": "NEW BOS",
+    "sent_at": 1796855347
   }
 ]
