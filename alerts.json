@@ -4380,5 +4380,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1796892300,
     "last_sent": 1796899416
+  },
+  "AKE_USDT_1h_LONG_1796983200": {
+    "symbol": "AKE_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1796983200,
+    "last_sent": 1797021232
   }
 }

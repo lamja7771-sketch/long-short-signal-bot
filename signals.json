@@ -21541,5 +21541,33 @@
     "last_candle_close": 0.05333,
     "alert_type": "NEW BOS",
     "sent_at": 1796899416
+  },
+  {
+    "symbol": "AKE_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "entry": 0.0006027,
+    "stop_loss": 0.0005618,
+    "tp1": 0.000632835,
+    "tp2": 0.00066297,
+    "tp3": 0.0006835308536622355,
+    "sma50": 0.0005565699999999999,
+    "ema20": 0.0005929580998492531,
+    "ema200": 0.0006835308536622355,
+    "gap_percent": 22.811300224991573,
+    "price_gap_ratio": 0.36334034207680627,
+    "bos_type": "BULLISH BOS",
+    "bos_price": 0.0005727,
+    "bos_timestamp": 1796983200,
+    "bos_candle_timestamp": 1796983200,
+    "bos_open": 0.0005645,
+    "bos_high": 0.0005878,
+    "bos_low": 0.0005618,
+    "bos_close": 0.000579,
+    "swing_timestamp": 1796929200,
+    "last_candle_timestamp": 1797015600,
+    "last_candle_close": 0.0006165,
+    "alert_type": "NEW BOS",
+    "sent_at": 1797021232
   }
 ]
