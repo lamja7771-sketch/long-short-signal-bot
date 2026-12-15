@@ -4436,5 +4436,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1797208200,
     "last_sent": 1797230526
+  },
+  "EDEN_USDT_15m_SHORT_1797291900": {
+    "symbol": "EDEN_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1797291900,
+    "last_sent": 1797302900
+  },
+  "JOE_USDT_15m_SHORT_1797277500": {
+    "symbol": "JOE_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1797277500,
+    "last_sent": 1797302900
   }
 }
