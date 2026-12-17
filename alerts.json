@@ -4456,7 +4456,7 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1797019200,
-    "last_sent": 1797450529
+    "last_sent": 1797492005
   },
   "O_USDT_15m_SHORT_1797341400": {
     "symbol": "O_USDT",
@@ -4478,5 +4478,12 @@
     "direction": "LONG",
     "bos_timestamp": 1797382800,
     "last_sent": 1797450529
+  },
+  "NES_USDT_15m_LONG_1797474600": {
+    "symbol": "NES_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1797474600,
+    "last_sent": 1797492005
   }
 }
