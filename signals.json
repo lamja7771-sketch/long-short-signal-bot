@@ -22157,5 +22157,33 @@
     "last_candle_close": 0.00756,
     "alert_type": "HOURLY BOS REPEAT",
     "sent_at": 1797517920
+  },
+  {
+    "symbol": "TRUTH_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "entry": 0.007551,
+    "stop_loss": 0.006339,
+    "tp1": 0.007928550000000001,
+    "tp2": 0.0083061,
+    "tp3": 0.00877468005509978,
+    "sma50": 0.0072289599999999996,
+    "ema20": 0.0074715804146625155,
+    "ema200": 0.00877468005509978,
+    "gap_percent": 21.38232961725865,
+    "price_gap_ratio": 0.20834303012210847,
+    "bos_type": "BULLISH BOS",
+    "bos_price": 0.006384,
+    "bos_timestamp": 1797382800,
+    "bos_candle_timestamp": 1797382800,
+    "bos_open": 0.00634,
+    "bos_high": 0.006658,
+    "bos_low": 0.006339,
+    "bos_close": 0.006649,
+    "swing_timestamp": 1797339600,
+    "last_candle_timestamp": 1797530400,
+    "last_candle_close": 0.00755,
+    "alert_type": "HOURLY BOS REPEAT",
+    "sent_at": 1797535073
   }
 ]
