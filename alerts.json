@@ -4456,7 +4456,7 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1797019200,
-    "last_sent": 1797517920
+    "last_sent": 1797559154
   },
   "O_USDT_15m_SHORT_1797341400": {
     "symbol": "O_USDT",
@@ -4485,5 +4485,12 @@
     "direction": "LONG",
     "bos_timestamp": 1797474600,
     "last_sent": 1797492005
+  },
+  "AEON_USDT_15m_SHORT_1797547500": {
+    "symbol": "AEON_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1797547500,
+    "last_sent": 1797559154
   }
 }
