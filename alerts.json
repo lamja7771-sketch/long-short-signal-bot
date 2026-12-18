@@ -4499,5 +4499,12 @@
     "direction": "LONG",
     "bos_timestamp": 1797544800,
     "last_sent": 1797622296
+  },
+  "CLO_USDT_1h_SHORT_1797584400": {
+    "symbol": "CLO_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1797584400,
+    "last_sent": 1797635109
   }
 }
