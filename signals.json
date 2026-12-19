@@ -22493,5 +22493,33 @@
     "last_candle_close": 0.2875,
     "alert_type": "NEW BOS",
     "sent_at": 1797714193
+  },
+  {
+    "symbol": "FRAX_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "entry": 0.2883,
+    "stop_loss": 0.2912,
+    "tp1": 0.273885,
+    "tp2": 0.25947000000000003,
+    "tp3": 0.2578137912439013,
+    "sma50": 0.310964,
+    "ema20": 0.2919757416557306,
+    "ema200": 0.2578137912439013,
+    "gap_percent": 20.615735294709918,
+    "price_gap_ratio": 0.4264141295098759,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 0.2875,
+    "bos_timestamp": 1797670800,
+    "bos_candle_timestamp": 1797670800,
+    "bos_open": 0.2912,
+    "bos_high": 0.2912,
+    "bos_low": 0.2818,
+    "bos_close": 0.2848,
+    "swing_timestamp": 1797627600,
+    "last_candle_timestamp": 1797717600,
+    "last_candle_close": 0.289,
+    "alert_type": "HOURLY BOS REPEAT",
+    "sent_at": 1797724355
   }
 ]
