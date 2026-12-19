@@ -4505,6 +4505,27 @@
     "timeframe": "1h",
     "direction": "SHORT",
     "bos_timestamp": 1797584400,
-    "last_sent": 1797635109
+    "last_sent": 1797645725
+  },
+  "EDEN_USDT_4h_SHORT_1797336000": {
+    "symbol": "EDEN_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "bos_timestamp": 1797336000,
+    "last_sent": 1797645725
+  },
+  "EDEN_USDT_1h_LONG_1797555600": {
+    "symbol": "EDEN_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1797555600,
+    "last_sent": 1797645725
+  },
+  "EDEN_USDT_15m_SHORT_1797642000": {
+    "symbol": "EDEN_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1797642000,
+    "last_sent": 1797645725
   }
 }
