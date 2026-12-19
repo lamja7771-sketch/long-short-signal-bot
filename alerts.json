@@ -4527,5 +4527,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1797642000,
     "last_sent": 1797645725
+  },
+  "FRAX_USDT_1h_SHORT_1797670800": {
+    "symbol": "FRAX_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1797670800,
+    "last_sent": 1797714193
   }
 }
