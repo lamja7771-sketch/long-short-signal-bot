@@ -22633,5 +22633,33 @@
     "last_candle_close": 0.00059,
     "alert_type": "NEW BOS",
     "sent_at": 1797913210
+  },
+  {
+    "symbol": "JELLYJELLY_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "entry": 0.02482,
+    "stop_loss": 0.0239,
+    "tp1": 0.026061,
+    "tp2": 0.027302,
+    "tp3": 0.027903756939216057,
+    "sma50": 0.0237774,
+    "ema20": 0.024525961799715976,
+    "ema200": 0.027903756939216057,
+    "gap_percent": 17.354113314391213,
+    "price_gap_ratio": 0.2526683986281796,
+    "bos_type": "BULLISH BOS",
+    "bos_price": 0.02392,
+    "bos_timestamp": 1797927300,
+    "bos_candle_timestamp": 1797927300,
+    "bos_open": 0.0239,
+    "bos_high": 0.02463,
+    "bos_low": 0.0239,
+    "bos_close": 0.02442,
+    "swing_timestamp": 1797908400,
+    "last_candle_timestamp": 1797939000,
+    "last_candle_close": 0.02491,
+    "alert_type": "NEW BOS",
+    "sent_at": 1797940341
   }
 ]

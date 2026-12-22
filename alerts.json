@@ -4555,5 +4555,12 @@
     "direction": "LONG",
     "bos_timestamp": 1797902100,
     "last_sent": 1797913210
+  },
+  "JELLYJELLY_USDT_15m_LONG_1797927300": {
+    "symbol": "JELLYJELLY_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1797927300,
+    "last_sent": 1797940341
   }
 }
