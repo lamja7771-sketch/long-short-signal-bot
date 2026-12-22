@@ -4541,5 +4541,19 @@
     "direction": "LONG",
     "bos_timestamp": 1797595200,
     "last_sent": 1797778680
+  },
+  "ANDD_USDT_1h_LONG_1797861600": {
+    "symbol": "ANDD_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1797861600,
+    "last_sent": 1797913210
+  },
+  "TAC_USDT_15m_LONG_1797902100": {
+    "symbol": "TAC_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1797902100,
+    "last_sent": 1797913210
   }
 }
