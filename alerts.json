@@ -4576,5 +4576,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1798021800,
     "last_sent": 1798047708
+  },
+  "HEI_USDT_15m_LONG_1798056900": {
+    "symbol": "HEI_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1798056900,
+    "last_sent": 1798064245
   }
 }

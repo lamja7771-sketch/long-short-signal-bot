@@ -22717,5 +22717,33 @@
     "last_candle_close": 0.000706,
     "alert_type": "NEW BOS",
     "sent_at": 1798047708
+  },
+  {
+    "symbol": "HEI_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "entry": 0.00907,
+    "stop_loss": 0.00894,
+    "tp1": 0.0095235,
+    "tp2": 0.009977000000000001,
+    "tp3": 0.00986320781218017,
+    "sma50": 0.0088364,
+    "ema20": 0.008952471122649058,
+    "ema200": 0.00986320781218017,
+    "gap_percent": 11.620205198725383,
+    "price_gap_ratio": 0.22750119080610545,
+    "bos_type": "BULLISH BOS",
+    "bos_price": 0.00901,
+    "bos_timestamp": 1798056900,
+    "bos_candle_timestamp": 1798056900,
+    "bos_open": 0.00901,
+    "bos_high": 0.00913,
+    "bos_low": 0.00894,
+    "bos_close": 0.00902,
+    "swing_timestamp": 1798045200,
+    "last_candle_timestamp": 1798063200,
+    "last_candle_close": 0.00901,
+    "alert_type": "NEW BOS",
+    "sent_at": 1798064245
   }
 ]
