@@ -4569,5 +4569,12 @@
     "direction": "LONG",
     "bos_timestamp": 1797969600,
     "last_sent": 1797996869
+  },
+  "TOWNS_USDT_15m_SHORT_1798021800": {
+    "symbol": "TOWNS_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798021800,
+    "last_sent": 1798047708
   }
 }
