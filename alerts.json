@@ -4604,5 +4604,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1798058700,
     "last_sent": 1798080430
+  },
+  "O_USDT_15m_LONG_1798107300": {
+    "symbol": "O_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1798107300,
+    "last_sent": 1798131055
   }
 }
