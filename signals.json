@@ -22857,5 +22857,33 @@
     "last_candle_close": 0.2056,
     "alert_type": "NEW BOS",
     "sent_at": 1798131055
+  },
+  {
+    "symbol": "SNXX_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "entry": 14.831,
+    "stop_loss": 14.854,
+    "tp1": 14.08945,
+    "tp2": 13.3479,
+    "tp3": 11.127992327704566,
+    "sma50": 15.93494,
+    "ema20": 15.014881892505407,
+    "ema200": 11.127992327704566,
+    "gap_percent": 43.19689959102433,
+    "price_gap_ratio": 0.22965508993628006,
+    "bos_type": "BEARISH BOS",
+    "bos_price": 14.258,
+    "bos_timestamp": 1797940800,
+    "bos_candle_timestamp": 1797940800,
+    "bos_open": 14.68,
+    "bos_high": 14.854,
+    "bos_low": 13.598,
+    "bos_close": 14.248,
+    "swing_timestamp": 1797595200,
+    "last_candle_timestamp": 1798128000,
+    "last_candle_close": 14.798,
+    "alert_type": "NEW BOS",
+    "sent_at": 1798148655
   }
 ]

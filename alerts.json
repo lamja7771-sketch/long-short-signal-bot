@@ -4611,5 +4611,12 @@
     "direction": "LONG",
     "bos_timestamp": 1798107300,
     "last_sent": 1798131055
+  },
+  "SNXX_USDT_4h_SHORT_1797940800": {
+    "symbol": "SNXX_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "bos_timestamp": 1797940800,
+    "last_sent": 1798148655
   }
 }
