@@ -4583,5 +4583,26 @@
     "direction": "LONG",
     "bos_timestamp": 1798056900,
     "last_sent": 1798064245
+  },
+  "BTW_USDT_15m_LONG_1798053300": {
+    "symbol": "BTW_USDT",
+    "timeframe": "15m",
+    "direction": "LONG",
+    "bos_timestamp": 1798053300,
+    "last_sent": 1798080430
+  },
+  "HOME_USDT_15m_SHORT_1798077600": {
+    "symbol": "HOME_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798077600,
+    "last_sent": 1798080430
+  },
+  "CRML_USDT_15m_SHORT_1798058700": {
+    "symbol": "CRML_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798058700,
+    "last_sent": 1798080430
   }
 }
