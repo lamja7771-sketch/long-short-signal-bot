@@ -4618,5 +4618,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1797940800,
     "last_sent": 1798148655
+  },
+  "INIT_USDT_4h_SHORT_1797854400": {
+    "symbol": "INIT_USDT",
+    "timeframe": "4h",
+    "direction": "SHORT",
+    "bos_timestamp": 1797854400,
+    "last_sent": 1798163878
+  },
+  "TAC_USDT_1h_LONG_1798038000": {
+    "symbol": "TAC_USDT",
+    "timeframe": "1h",
+    "direction": "LONG",
+    "bos_timestamp": 1798038000,
+    "last_sent": 1798163878
   }
 }
