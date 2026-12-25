@@ -4617,7 +4617,7 @@
     "timeframe": "4h",
     "direction": "SHORT",
     "bos_timestamp": 1797940800,
-    "last_sent": 1798148655
+    "last_sent": 1798214510
   },
   "INIT_USDT_4h_SHORT_1797854400": {
     "symbol": "INIT_USDT",
@@ -4632,5 +4632,12 @@
     "direction": "LONG",
     "bos_timestamp": 1798038000,
     "last_sent": 1798163878
+  },
+  "4_USDT_15m_SHORT_1798204500": {
+    "symbol": "4_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798204500,
+    "last_sent": 1798214510
   }
 }
