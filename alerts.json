@@ -4639,5 +4639,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1798204500,
     "last_sent": 1798214510
+  },
+  "DIA_USDT_1h_SHORT_1798156800": {
+    "symbol": "DIA_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1798156800,
+    "last_sent": 1798233479
   }
 }
