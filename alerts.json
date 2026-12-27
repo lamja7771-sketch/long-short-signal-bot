@@ -4653,5 +4653,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1798300800,
     "last_sent": 1798325199
+  },
+  "HOME_USDT_1h_SHORT_1798246800": {
+    "symbol": "HOME_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1798246800,
+    "last_sent": 1798360944
+  },
+  "CATI_USDT_1h_SHORT_1798318800": {
+    "symbol": "CATI_USDT",
+    "timeframe": "1h",
+    "direction": "SHORT",
+    "bos_timestamp": 1798318800,
+    "last_sent": 1798360944
   }
 }
