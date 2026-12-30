@@ -4687,6 +4687,13 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1798401600,
-    "last_sent": 1798648747
+    "last_sent": 1798669895
+  },
+  "RED_USDT_15m_SHORT_1798664400": {
+    "symbol": "RED_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798664400,
+    "last_sent": 1798669895
   }
 }
