@@ -4687,7 +4687,7 @@
     "timeframe": "4h",
     "direction": "LONG",
     "bos_timestamp": 1798401600,
-    "last_sent": 1798669895
+    "last_sent": 1798686119
   },
   "RED_USDT_15m_SHORT_1798664400": {
     "symbol": "RED_USDT",
@@ -4695,5 +4695,19 @@
     "direction": "SHORT",
     "bos_timestamp": 1798664400,
     "last_sent": 1798669895
+  },
+  "RED_USDT_15m_SHORT_1798677000": {
+    "symbol": "RED_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798677000,
+    "last_sent": 1798686119
+  },
+  "KGEN_USDT_15m_SHORT_1798664400": {
+    "symbol": "KGEN_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798664400,
+    "last_sent": 1798686119
   }
 }
