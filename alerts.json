@@ -4716,5 +4716,12 @@
     "direction": "LONG",
     "bos_timestamp": 1798734600,
     "last_sent": 1798760205
+  },
+  "C98_USDT_15m_SHORT_1798780500": {
+    "symbol": "C98_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798780500,
+    "last_sent": 1798807263
   }
 }
