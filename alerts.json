@@ -4744,5 +4744,12 @@
     "direction": "SHORT",
     "bos_timestamp": 1798847100,
     "last_sent": 1798853789
+  },
+  "CNPY_USDT_4h_LONG_1798617600": {
+    "symbol": "CNPY_USDT",
+    "timeframe": "4h",
+    "direction": "LONG",
+    "bos_timestamp": 1798617600,
+    "last_sent": 1798878649
   }
 }
