@@ -4730,5 +4730,19 @@
     "direction": "LONG",
     "bos_timestamp": 1798821900,
     "last_sent": 1798835627
+  },
+  "US_USDT_15m_SHORT_1798848000": {
+    "symbol": "US_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798848000,
+    "last_sent": 1798853789
+  },
+  "POPCAT_USDT_15m_SHORT_1798847100": {
+    "symbol": "POPCAT_USDT",
+    "timeframe": "15m",
+    "direction": "SHORT",
+    "bos_timestamp": 1798847100,
+    "last_sent": 1798853789
   }
 }
